@@ -10,7 +10,7 @@
   "iot_class": "cloud_push",
   "issue_tracker": "https://github.com/ZacheryThomas/homeassistant-smartrent/issues",
   "requirements": [
-    "smartrent-py==0.5.0"
+    "smartrent-py@https://github.com/pendo324/smartrent-py.git@fix-websocket-dependency"
   ],
   "version": "0.5.2"
 }
